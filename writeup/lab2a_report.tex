@@ -54,7 +54,7 @@
 \thispagestyle{empty}
 
 \begin{abstract}
-本实验深入探讨了栈溢出漏洞及返回导向编程(ROP)利用技术。通过6个递进式的实战题目，系统学习了从基础的返回地址覆盖到高级的ASLR绕过技术。实验涵盖了现代二进制保护机制(NX、Canary、ASLR)的绕过方法，包括ret2text、ret2shellcode、ret2syscall和ret2libc等典型攻击技术。所有利用代码使用Python pwntools框架实现，完整代码已开源至Git仓库。
+本实验深入探讨了栈溢出漏洞及返回导向编程(ROP)利用技术。通过6个递进式的实战题目，系统学习了从基础的返回地址覆盖到高级的ASLR绕过技术。实验涵盖了现代二进制保护机制(NX、Canary、ASLR)的绕过方法，包括ret2text、ret2shellcode、ret2syscall和ret2libc等典型攻击技术。所有利用代码使用Python pwntools框架实现，完整代码已开源至Git仓库：\url{https://github.com/lyc289/safety-lab2}
 \end{abstract}
 
 \newpage
@@ -379,7 +379,9 @@ p.interactive()
 \section{附录}
 
 \subsection{完整代码}
-所有利用脚本已开源至Git仓库，包含：
+所有利用脚本已开源至GitHub仓库：\url{https://github.com/lyc289/safety-lab2}
+
+包含内容：
 \begin{itemize}[leftmargin=2em]
     \item 6个完整的Python利用脚本
     \item 详细的代码注释和使用说明
